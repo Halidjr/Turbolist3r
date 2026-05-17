@@ -96,7 +96,7 @@ def banner():
             | | | \_| | |  | |_) | () || | \__ \ |_ ___) | |
             |_|  \____|_|  |_.__/\____/|_|_|___/\__|____/|_|%s%s
 
-          # Based on Sublist3r by Ahmed Aboul-Ela - @aboul3la
+          # Based on Sublist3r by Ahmed Aboul-Ela - @aboul3la ad reviewed by halidjr
           # Forked by Carl Pearson - github.com/fleetcaptain
     """ % (R, W, Y))
 
